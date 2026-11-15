@@ -4123,5 +4123,27 @@
     "heldversion": "11.02",
     "helddate": "2026/6/29",
     "release": null
+  },
+  {
+    "id": "mobo_mwhw6g6955srfl",
+    "model": "B760M Pro-A/D4 Gen5 WiFi",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5%20WiFi",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5%20WiFi/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/11/9",
+    "release": "2026/11/9"
+  },
+  {
+    "id": "mobo_mwhw6l6x5bap00",
+    "model": "B760M Pro-A/D4 Gen5",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/11/9",
+    "release": "2026/11/9"
   }
 ]
