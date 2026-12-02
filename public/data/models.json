@@ -1716,17 +1716,6 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2rzngfk",
-    "model": "B550 Phantom Gaming 4/ac",
-    "maker": "AMD",
-    "socket": "AM4",
-    "link": "https://asrock.com/mb/amd/B550%20Phantom%20Gaming%204ac",
-    "biospage": "https://www.asrock.com/mb/amd/B550%20Phantom%20Gaming%204ac/bios.html",
-    "heldversion": "4.00",
-    "helddate": "2026/9/10",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv2e46i1b",
     "model": "B550 Phantom Gaming 4",
     "maker": "AMD",
@@ -1944,6 +1933,17 @@
     "biospage": "https://www.asrock.com/mb/intel/Z790%20Taichi%20Lite/bios.html",
     "heldversion": "13.01",
     "helddate": "2026/6/26",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2rzngfk",
+    "model": "B550 Phantom Gaming 4/ac",
+    "maker": "AMD",
+    "socket": "AM4",
+    "link": "https://asrock.com/mb/amd/B550%20Phantom%20Gaming%204ac",
+    "biospage": "https://www.asrock.com/mb/amd/B550%20Phantom%20Gaming%204ac/bios.html",
+    "heldversion": "4.00",
+    "helddate": "2026/9/10",
     "release": null
   },
   {
@@ -3482,8 +3482,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X600M-STX%20R2.0",
     "biospage": "https://www.asrock.com/mb/amd/X600M-STX%20R2.0/bios.html",
-    "heldversion": "1.23",
-    "helddate": "2025/11/6",
+    "heldversion": "1.33",
+    "helddate": "2026/9/10",
     "release": "2025/7/21"
   },
   {
@@ -3982,6 +3982,28 @@
     "release": "2026/10/6"
   },
   {
+    "id": "mobo_mwhw6g6955srfl",
+    "model": "B760M Pro-A/D4 Gen5 WiFi",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5%20WiFi",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5%20WiFi/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/11/9",
+    "release": "2026/11/9"
+  },
+  {
+    "id": "mobo_mwhw6l6x5bap00",
+    "model": "B760M Pro-A/D4 Gen5",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/11/9",
+    "release": "2026/11/9"
+  },
+  {
     "id": "mobo_m68rfcv2uhettz",
     "model": "B450M/ac",
     "maker": "AMD",
@@ -4123,27 +4145,5 @@
     "heldversion": "11.02",
     "helddate": "2026/6/29",
     "release": null
-  },
-  {
-    "id": "mobo_mwhw6g6955srfl",
-    "model": "B760M Pro-A/D4 Gen5 WiFi",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5%20WiFi",
-    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5%20WiFi/bios.html",
-    "heldversion": "1.07",
-    "helddate": "2026/11/9",
-    "release": "2026/11/9"
-  },
-  {
-    "id": "mobo_mwhw6l6x5bap00",
-    "model": "B760M Pro-A/D4 Gen5",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5",
-    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5/bios.html",
-    "heldversion": "1.07",
-    "helddate": "2026/11/9",
-    "release": "2026/11/9"
   }
 ]
