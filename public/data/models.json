@@ -880,14 +880,14 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2xp0dt8",
-    "model": "B850M-X WiFi",
+    "id": "mobo_m68rfcv23872ul",
+    "model": "B850M-X",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M-X%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/B850M-X%20WiFi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/23",
+    "link": "https://asrock.com/mb/amd/B850M-X",
+    "biospage": "https://www.asrock.com/mb/amd/B850M-X/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/29",
     "release": null
   },
   {
@@ -968,25 +968,25 @@
     "release": null
   },
   {
+    "id": "mobo_m68rfcv2u9j6wi",
+    "model": "X670E Taichi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/X670E%20Taichi",
+    "biospage": "https://www.asrock.com/mb/amd/X670E%20Taichi/bios.html",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
+    "release": null
+  },
+  {
     "id": "mobo_m68rfcv2qeqoxf",
     "model": "X670E Pro RS",
     "maker": "AMD",
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X670E%20Pro%20RS",
     "biospage": "https://www.asrock.com/mb/amd/X670E%20Pro%20RS/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/16",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv23872ul",
-    "model": "B850M-X",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M-X",
-    "biospage": "https://www.asrock.com/mb/amd/B850M-X/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/23",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
     "release": null
   },
   {
@@ -1009,6 +1009,17 @@
     "biospage": "https://www.asrock.com/mb/amd/B850%20Steel%20Legend%20WiFi/bios.html",
     "heldversion": "4.60",
     "helddate": "2026/10/7",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2xp0dt8",
+    "model": "B850M-X WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B850M-X%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/B850M-X%20WiFi/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/29",
     "release": null
   },
   {
@@ -1089,14 +1100,14 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2u9j6wi",
-    "model": "X670E Taichi",
+    "id": "mobo_m68rfcv2iljqwv",
+    "model": "X670E Steel Legend",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/X670E%20Taichi",
-    "biospage": "https://www.asrock.com/mb/amd/X670E%20Taichi/bios.html",
-    "heldversion": "4.41",
-    "helddate": "2026/6/30",
+    "link": "https://asrock.com/mb/amd/X670E%20Steel%20Legend",
+    "biospage": "https://www.asrock.com/mb/amd/X670E%20Steel%20Legend/bios.html",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
     "release": null
   },
   {
@@ -1108,17 +1119,6 @@
     "biospage": "https://pg.asrock.com/mb/amd/X870%20Riptide%20WiFi/bios.html",
     "heldversion": "4.43",
     "helddate": "2026/7/2",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv2iljqwv",
-    "model": "X670E Steel Legend",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/X670E%20Steel%20Legend",
-    "biospage": "https://www.asrock.com/mb/amd/X670E%20Steel%20Legend/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/15",
     "release": null
   },
   {
@@ -1276,12 +1276,12 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2cfn8nx",
-    "model": "B650 Pro RS WiFi",
+    "id": "mobo_m68rfcv26z3vfh",
+    "model": "B650M PG Lightning WiFi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650%20Pro%20RS%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/B650%20Pro%20RS%20WiFi/bios.html",
+    "link": "https://asrock.com/mb/amd/B650M%20PG%20Lightning%20WiFi",
+    "biospage": "https://pg.asrock.com/mb/amd/B650M%20PG%20Lightning%20WiFi/bios.html",
     "heldversion": "4.60",
     "helddate": "2026/10/19",
     "release": null
@@ -1309,36 +1309,36 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2wbp3si",
-    "model": "A620M Pro RS WiFi",
+    "id": "mobo_m68rfcv2ot347m",
+    "model": "B650 LiveMixer",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620M%20Pro%20RS%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/A620M%20Pro%20RS%20WiFi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/22",
+    "link": "https://asrock.com/mb/amd/B650%20LiveMixer",
+    "biospage": "https://www.asrock.com/mb/amd/B650%20LiveMixer/bios.html",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
     "release": null
   },
   {
-    "id": "mobo_m68rfcv26z3vfh",
-    "model": "B650M PG Lightning WiFi",
+    "id": "mobo_m68rfcv2rpj9cl",
+    "model": "B650M PG Lightning",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M%20PG%20Lightning%20WiFi",
-    "biospage": "https://pg.asrock.com/mb/amd/B650M%20PG%20Lightning%20WiFi/bios.html",
+    "link": "https://asrock.com/mb/amd/B650M%20PG%20Lightning",
+    "biospage": "https://pg.asrock.com/mb/amd/B650M%20PG%20Lightning/bios.html",
     "heldversion": "4.60",
     "helddate": "2026/10/19",
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2s0jjen",
-    "model": "B650M-H/M.2+ WiFi",
+    "id": "mobo_m68rfcv2so0wf5",
+    "model": "B650M-H/M.2+",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M-HM.2+%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/B650M-HM.2+%20WiFi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/8",
+    "link": "https://asrock.com/mb/amd/B650M-HM.2+",
+    "biospage": "https://www.asrock.com/mb/amd/B650M-HM.2+/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/20",
     "release": null
   },
   {
@@ -1386,47 +1386,47 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2ot347m",
-    "model": "B650 LiveMixer",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650%20LiveMixer",
-    "biospage": "https://www.asrock.com/mb/amd/B650%20LiveMixer/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/16",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv2x2gxmp",
     "model": "B650M PG Riptide",
     "maker": "AMD",
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650M%20PG%20Riptide",
     "biospage": "https://pg.asrock.com/mb/amd/B650M%20PG%20Riptide/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/16",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2rpj9cl",
-    "model": "B650M PG Lightning",
+    "id": "mobo_m68rfcv2c0u8ux",
+    "model": "B650E Taichi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M%20PG%20Lightning",
-    "biospage": "https://pg.asrock.com/mb/amd/B650M%20PG%20Lightning/bios.html",
+    "link": "https://asrock.com/mb/amd/B650E%20Taichi",
+    "biospage": "https://www.asrock.com/mb/amd/B650E%20Taichi/bios.html",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2d1t9ha",
+    "model": "B650 Pro RS",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B650%20Pro%20RS",
+    "biospage": "https://www.asrock.com/mb/amd/B650%20Pro%20RS/bios.html",
     "heldversion": "4.60",
     "helddate": "2026/10/19",
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2so0wf5",
-    "model": "B650M-H/M.2+",
+    "id": "mobo_m68rfcv2nt8rv5",
+    "model": "A620M-HDV/M.2+",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M-HM.2+",
-    "biospage": "https://www.asrock.com/mb/amd/B650M-HM.2+/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/8",
+    "link": "https://asrock.com/mb/amd/A620M-HDVM.2+",
+    "biospage": "https://www.asrock.com/mb/amd/A620M-HDVM.2+/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/20",
     "release": null
   },
   {
@@ -1441,12 +1441,12 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2d1t9ha",
-    "model": "B650 Pro RS",
+    "id": "mobo_m68rfcv2vb4mg3",
+    "model": "B650M Pro RS WiFi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650%20Pro%20RS",
-    "biospage": "https://www.asrock.com/mb/amd/B650%20Pro%20RS/bios.html",
+    "link": "https://asrock.com/mb/amd/B650M%20Pro%20RS%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro%20RS%20WiFi/bios.html",
     "heldversion": "4.60",
     "helddate": "2026/10/19",
     "release": null
@@ -1474,6 +1474,17 @@
     "release": null
   },
   {
+    "id": "mobo_m68rfcv2cfn8nx",
+    "model": "B650 Pro RS WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B650%20Pro%20RS%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/B650%20Pro%20RS%20WiFi/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/19",
+    "release": null
+  },
+  {
     "id": "mobo_m68rfcv2tm6bvq",
     "model": "Z790 LiveMixer",
     "maker": "Intel",
@@ -1485,12 +1496,12 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2vb4mg3",
-    "model": "B650M Pro RS WiFi",
+    "id": "mobo_m68rfcv2ex4uqa",
+    "model": "B650M-HDV/M.2",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M%20Pro%20RS%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro%20RS%20WiFi/bios.html",
+    "link": "https://asrock.com/mb/amd/B650M-HDVM.2",
+    "biospage": "https://www.asrock.com/mb/amd/B650M-HDVM.2/bios.html",
     "heldversion": "4.60",
     "helddate": "2026/10/19",
     "release": null
@@ -1507,14 +1518,14 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2nt8rv5",
-    "model": "A620M-HDV/M.2+",
+    "id": "mobo_m68rfcv2f48962",
+    "model": "A620M-HDVP",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620M-HDVM.2+",
-    "biospage": "https://www.asrock.com/mb/amd/A620M-HDVM.2+/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/8",
+    "link": "https://asrock.com/mb/amd/A620M-HDVP",
+    "biospage": "https://www.asrock.com/mb/amd/A620M-HDVP/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/29",
     "release": null
   },
   {
@@ -1529,14 +1540,14 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2f48962",
-    "model": "A620M-HDVP",
+    "id": "mobo_m68rfcv2wbp3si",
+    "model": "A620M Pro RS WiFi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620M-HDVP",
-    "biospage": "https://www.asrock.com/mb/amd/A620M-HDVP/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/13",
+    "link": "https://asrock.com/mb/amd/A620M%20Pro%20RS%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/A620M%20Pro%20RS%20WiFi/bios.html",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
     "release": null
   },
   {
@@ -1562,14 +1573,14 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2ex4uqa",
-    "model": "B650M-HDV/M.2",
+    "id": "mobo_m68rfcv2s0jjen",
+    "model": "B650M-H/M.2+ WiFi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M-HDVM.2",
-    "biospage": "https://www.asrock.com/mb/amd/B650M-HDVM.2/bios.html",
+    "link": "https://asrock.com/mb/amd/B650M-HM.2+%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/B650M-HM.2+%20WiFi/bios.html",
     "heldversion": "4.60",
-    "helddate": "2026/10/19",
+    "helddate": "2026/10/20",
     "release": null
   },
   {
@@ -1581,17 +1592,6 @@
     "biospage": "https://www.asrock.com/mb/intel/H610M-HDVM.2+%20D5/bios.html",
     "heldversion": "5.02",
     "helddate": "2025/10/13",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv2c0u8ux",
-    "model": "B650E Taichi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650E%20Taichi",
-    "biospage": "https://www.asrock.com/mb/amd/B650E%20Taichi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/22",
     "release": null
   },
   {
@@ -1713,17 +1713,6 @@
     "biospage": "https://www.asrock.com/mb/amd/B550%20PG%20Riptide/bios.html",
     "heldversion": "1.60",
     "helddate": "2022/11/3",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv2rzngfk",
-    "model": "B550 Phantom Gaming 4/ac",
-    "maker": "AMD",
-    "socket": "AM4",
-    "link": "https://asrock.com/mb/amd/B550%20Phantom%20Gaming%204ac",
-    "biospage": "https://www.asrock.com/mb/amd/B550%20Phantom%20Gaming%204ac/bios.html",
-    "heldversion": "2.40",
-    "helddate": "2022/10/20",
     "release": null
   },
   {
@@ -1947,14 +1936,14 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2vbnd5m",
-    "model": "A620M-HDV/M.2",
+    "id": "mobo_m68rfcv2rzngfk",
+    "model": "B550 Phantom Gaming 4/ac",
     "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620M-HDVM.2",
-    "biospage": "https://www.asrock.com/mb/amd/A620M-HDVM.2/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/23",
+    "socket": "AM4",
+    "link": "https://asrock.com/mb/amd/B550%20Phantom%20Gaming%204ac",
+    "biospage": "https://www.asrock.com/mb/amd/B550%20Phantom%20Gaming%204ac/bios.html",
+    "heldversion": "4.00",
+    "helddate": "2026/9/10",
     "release": null
   },
   {
@@ -1999,6 +1988,17 @@
     "biospage": "https://www.asrock.com/mb/amd/X470%20Taichi/bios.html",
     "heldversion": "10.60",
     "helddate": "2026/5/11",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2vbnd5m",
+    "model": "A620M-HDV/M.2",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/A620M-HDVM.2",
+    "biospage": "https://www.asrock.com/mb/amd/A620M-HDVM.2/bios.html",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
     "release": null
   },
   {
@@ -2624,19 +2624,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650E%20Steel%20Legend%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/B650E%20Steel%20Legend%20WiFi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/20",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv2cei1ug",
-    "model": "B650M Pro RS",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M%20Pro%20RS",
-    "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro%20RS/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/19",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
     "release": null
   },
   {
@@ -2769,6 +2758,17 @@
     "biospage": "https://www.asrock.com/mb/amd/AB350M-HDV/bios.html",
     "heldversion": "10.50",
     "helddate": "2026/4/7",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2cei1ug",
+    "model": "B650M Pro RS",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B650M%20Pro%20RS",
+    "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro%20RS/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/19",
     "release": null
   },
   {
@@ -3047,14 +3047,14 @@
     "release": null
   },
   {
-    "id": "mobo_m9p9u4d9icg3wc",
-    "model": "B840M-HVS",
+    "id": "mobo_m9p9v0a202dlc3",
+    "model": "A620AM-HVS",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B840M-HVS",
-    "biospage": "https://www.asrock.com/mb/amd/B840M-HVS/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/13",
+    "link": "https://asrock.com/mb/amd/A620AM-HVS",
+    "biospage": "https://www.asrock.com/mb/amd/A620AM-HVS/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/21",
     "release": "2025/2/26"
   },
   {
@@ -3212,14 +3212,25 @@
     "release": null
   },
   {
+    "id": "mobo_m9p9u4d9icg3wc",
+    "model": "B840M-HVS",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B840M-HVS",
+    "biospage": "https://www.asrock.com/mb/amd/B840M-HVS/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/21",
+    "release": "2025/2/26"
+  },
+  {
     "id": "mobo_mata7n8pzbmdwx",
     "model": "B850M-A",
     "maker": "AMD",
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850M-A",
     "biospage": "https://www.asrock.com/mb/amd/B850M-A/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/13",
+    "heldversion": "4.60",
+    "helddate": "2026/10/29",
     "release": "2025/4/24"
   },
   {
@@ -3289,17 +3300,6 @@
     "release": "2025/7/18"
   },
   {
-    "id": "mobo_mbnahyriighg11",
-    "model": "B650M-HDV/M.2 White",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M-HDVM.2%20White",
-    "biospage": "https://www.asrock.com/mb/amd/B650M-HDVM.2%20White/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/23",
-    "release": "2025/5/22"
-  },
-  {
     "id": "mobo_m68rfcv227ppov",
     "model": "Z690 Extreme WiFi 6E",
     "maker": "Intel",
@@ -3355,15 +3355,15 @@
     "release": null
   },
   {
-    "id": "mobo_mbnai5ckfqn100",
-    "model": "A620AI WiFi",
+    "id": "mobo_mbnahyriighg11",
+    "model": "B650M-HDV/M.2 White",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AI%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/A620AI%20WiFi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/13",
-    "release": "2025/6/5"
+    "link": "https://asrock.com/mb/amd/B650M-HDVM.2%20White",
+    "biospage": "https://www.asrock.com/mb/amd/B650M-HDVM.2%20White/bios.html",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
+    "release": "2025/5/22"
   },
   {
     "id": "mobo_m9p9ty1jsek7p4",
@@ -3388,26 +3388,15 @@
     "release": "2025/6/17"
   },
   {
-    "id": "mobo_m9p9v0a202dlc3",
-    "model": "A620AM-HVS",
+    "id": "mobo_mbnai5ckfqn100",
+    "model": "A620AI WiFi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AM-HVS",
-    "biospage": "https://www.asrock.com/mb/amd/A620AM-HVS/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/13",
-    "release": "2025/2/26"
-  },
-  {
-    "id": "mobo_mdz6dnwbosagxm",
-    "model": "A620M-C R2.0",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620M-C%20R2.0",
-    "biospage": "https://www.asrock.com/mb/amd/A620M-C%20R2.0/bios.html",
-    "heldversion": "4.45",
-    "helddate": "2026/8/19",
-    "release": "2025/6/20"
+    "link": "https://asrock.com/mb/amd/A620AI%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/A620AI%20WiFi/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/21",
+    "release": "2025/6/5"
   },
   {
     "id": "mobo_mdz6dhlw2c2qii",
@@ -3419,6 +3408,17 @@
     "heldversion": "4.60",
     "helddate": "2026/10/8",
     "release": "2025/7/9"
+  },
+  {
+    "id": "mobo_mdz6dnwbosagxm",
+    "model": "A620M-C R2.0",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/A620M-C%20R2.0",
+    "biospage": "https://www.asrock.com/mb/amd/A620M-C%20R2.0/bios.html",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
+    "release": "2025/6/20"
   },
   {
     "id": "mobo_mktdhpcdfiwaf0",
@@ -3482,8 +3482,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X600M-STX%20R2.0",
     "biospage": "https://www.asrock.com/mb/amd/X600M-STX%20R2.0/bios.html",
-    "heldversion": "1.23",
-    "helddate": "2025/11/6",
+    "heldversion": "1.33",
+    "helddate": "2026/9/10",
     "release": "2025/7/21"
   },
   {
@@ -3619,17 +3619,6 @@
     "release": "2025/9/2"
   },
   {
-    "id": "mobo_mptkfnwfmgqw35",
-    "model": "B650M Pro-A Gen5",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M%20Pro-A%20Gen5",
-    "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro-A%20Gen5/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/8",
-    "release": "2026/4/23"
-  },
-  {
     "id": "mobo_m68rfcv2sd7gzi",
     "model": "B850M Pro RS WiFi",
     "maker": "AMD",
@@ -3716,6 +3705,17 @@
     "heldversion": "3.02",
     "helddate": "2026/7/14",
     "release": "2025/9/30"
+  },
+  {
+    "id": "mobo_mptkfnwfmgqw35",
+    "model": "B650M Pro-A Gen5",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B650M%20Pro-A%20Gen5",
+    "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro-A%20Gen5/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/20",
+    "release": "2026/4/23"
   },
   {
     "id": "mobo_mn1etexijbdruq",
@@ -3850,17 +3850,6 @@
     "release": "2026/6/10"
   },
   {
-    "id": "mobo_mozi7danv15uez",
-    "model": "B650 Rock WiFi 7",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650%20Rock%20WiFi%207",
-    "biospage": "https://www.asrock.com/mb/amd/B650%20Rock%20WiFi%207/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/19",
-    "release": "2026/4/23"
-  },
-  {
     "id": "mobo_mrrjcek2xtvsdl",
     "model": "A620AM-P",
     "maker": "AMD",
@@ -3949,15 +3938,70 @@
     "release": "2026/8/26"
   },
   {
+    "id": "mobo_mozi7danv15uez",
+    "model": "B650 Rock WiFi 7",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B650%20Rock%20WiFi%207",
+    "biospage": "https://www.asrock.com/mb/amd/B650%20Rock%20WiFi%207/bios.html",
+    "heldversion": "4.60",
+    "helddate": "2026/10/19",
+    "release": "2026/4/23"
+  },
+  {
     "id": "mobo_mvdphsrj51rau6",
     "model": "B650M Pro-A Gen5 WiFi 6E",
     "maker": "AMD",
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650M%20Pro-A%20Gen5%20WiFi%206E",
     "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro-A%20Gen5%20WiFi%206E/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/10/7",
+    "heldversion": "4.61",
+    "helddate": "2026/10/20",
     "release": "2026/10/7"
+  },
+  {
+    "id": "mobo_mw7up0dpgzjv59",
+    "model": "B760 Pro RS/D4 Gen5 WiFi",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760%20Pro%20RSD4%20Gen5%20WiFi",
+    "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RSD4%20Gen5%20WiFi/bios.html",
+    "heldversion": "1.10",
+    "helddate": "2026/10/6",
+    "release": "2026/10/6"
+  },
+  {
+    "id": "mobo_mw7up5h34d0n8b",
+    "model": "B760 Pro RS/D4 Gen5",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760%20Pro%20RSD4%20Gen5",
+    "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RSD4%20Gen5/bios.html",
+    "heldversion": "1.10",
+    "helddate": "2026/10/6",
+    "release": "2026/10/6"
+  },
+  {
+    "id": "mobo_mwhw6g6955srfl",
+    "model": "B760M Pro-A/D4 Gen5 WiFi",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5%20WiFi",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5%20WiFi/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/11/9",
+    "release": "2026/11/9"
+  },
+  {
+    "id": "mobo_mwhw6l6x5bap00",
+    "model": "B760M Pro-A/D4 Gen5",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro-AD4%20Gen5/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/11/9",
+    "release": "2026/11/9"
   },
   {
     "id": "mobo_m68rfcv2uhettz",
@@ -3968,17 +4012,6 @@
     "biospage": "https://www.asrock.com/mb/amd/B450Mac/bios.html",
     "heldversion": "10.62[Beta]",
     "helddate": "2026/9/24",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv2fnno8h",
-    "model": "B650I Lightning WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650I%20Lightning%20WiFi",
-    "biospage": "https://pg.asrock.com/mb/amd/B650I%20Lightning%20WiFi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/23",
     "release": null
   },
   {
@@ -4089,6 +4122,17 @@
     "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro%20X3D/bios.html",
     "heldversion": "4.60",
     "helddate": "2026/10/12",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2fnno8h",
+    "model": "B650I Lightning WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B650I%20Lightning%20WiFi",
+    "biospage": "https://pg.asrock.com/mb/amd/B650I%20Lightning%20WiFi/bios.html",
+    "heldversion": "4.60[Beta]",
+    "helddate": "2026/11/6",
     "release": null
   },
   {
