@@ -1,3 +1,7 @@
+//USAGE NOTES
+//
+// From project ROOT (as it needs easy access to the .env):
+// node --env-file=.env testUtils/DButils.js <COMMAND> <PARAMS>
 import fs from "fs";
 import sql from "../public/js/db.js";
 
@@ -8,6 +12,47 @@ async function viewUsers() {
     console.log("Users in the database:", users);
   } catch (error) {
     console.error("Error fetching data:", error);
+  }
+}
+
+// Function to find a specific user by email
+async function findUserByEmail(email) {
+  try {
+    const result = await sql`
+      SELECT * FROM users
+      WHERE email = ${email};
+    `;
+
+    if (result.length > 0) {
+      console.log("User found:", JSON.stringify(result, null, 2));
+    } else {
+      console.log(`No user found with email '${email}'.`);
+    }
+  } catch (error) {
+    console.error("Error fetching user:", error);
+  }
+}
+
+// Function to update a user's email address
+async function updateUserEmail(oldEmail, newEmail) {
+  try {
+    const result = await sql`
+      UPDATE users
+      SET email = ${newEmail}
+      WHERE email = ${oldEmail}
+      RETURNING *;
+    `;
+
+    if (result.length > 0) {
+      console.log(
+        `Successfully updated email from ${oldEmail} to ${newEmail}:`,
+        JSON.stringify(result, null, 2)
+      );
+    } else {
+      console.log(`No user found with email '${oldEmail}'.`);
+    }
+  } catch (error) {
+    console.error("Error updating user email:", error);
   }
 }
 
@@ -56,10 +101,7 @@ async function getSocketCounts() {
 
 async function modelsToJson() {
   try {
-    // Query the database for all models
     const models = await sql`SELECT * FROM models`;
-
-    // Write the models to a JSON file
     fs.writeFileSync("models.json", JSON.stringify(models, null, 2));
     console.log("Data successfully exported to models.json");
   } catch (err) {
@@ -89,7 +131,6 @@ async function userVerReset(email) {
 
 async function massResetUserDatesViaArray() {
   //i.e: "user_m7ebu1p0sr35ml"
-
   const userIdsArray = ["dummy"];
 
   for (const id of userIdsArray) {
@@ -214,19 +255,18 @@ async function verifyUser(email) {
 }
 
 async function sendJsonToDB() {
-  // Load JSON data
   const data = JSON.parse(fs.readFileSync("./public/data/users.json", "utf8"));
 
   try {
     for (const item of data) {
       await sql`
-		INSERT INTO users (id, email, mobo, givenversion, lastcontacted, verified, signupdate, givendate)
-		VALUES (${item.id}, ${item.email}, ${item.mobo}, ${item.givenversion}, ${item.lastcontacted}, ${item.verified}, ${item.givendate}, ${item.signupdate})
-		ON CONFLICT (id) DO NOTHING
-	  `;
+        INSERT INTO users (id, email, mobo, givenversion, lastcontacted, verified, signupdate, givendate)
+        VALUES (${item.id}, ${item.email}, ${item.mobo}, ${item.givenversion}, ${item.lastcontacted}, ${item.verified}, ${item.givendate}, ${item.signupdate})
+        ON CONFLICT (id) DO NOTHING
+      `;
     }
 
-    console.log(`Successfully imported`);
+    console.log("Successfully imported");
   } catch (error) {
     console.error("Error importing data:", error);
   }
@@ -235,19 +275,17 @@ async function sendJsonToDB() {
 async function viewSchema() {
   console.log(
     await sql`
-SELECT 
-    column_name, 
-    data_type, 
-    character_maximum_length,
-    numeric_precision,
-    numeric_scale,
-    is_nullable, 
-    column_default
-FROM 
-    information_schema.columns 
-WHERE 
-    table_name = 'users';
-`
+      SELECT 
+        column_name, 
+        data_type, 
+        character_maximum_length,
+        numeric_precision,
+        numeric_scale,
+        is_nullable, 
+        column_default
+      FROM information_schema.columns 
+      WHERE table_name = 'users';
+    `
   );
 }
 
@@ -262,17 +300,34 @@ async function makeDonator(id) {
 
 // Process CLI arguments
 const functionName = process.argv[2];
-const param = process.argv[3]; // Capture email if needed
+const param = process.argv[3];
+const param2 = process.argv[4];
 
 // USAGE:
 // node DButils.js viewUsers
 // node DButils.js viewModels
 // node DButils.js userVerReset user@example.com
+// node DButils.js findUserByEmail user@example.com
+// node DButils.js updateUserEmail old@example.com new@example.com
 
 (async () => {
   switch (functionName) {
     case "viewUsers":
       await viewUsers();
+      break;
+    case "findUserByEmail":
+      if (!param) {
+        console.error("Error: Email is required for findUserByEmail.");
+        break;
+      }
+      await findUserByEmail(param);
+      break;
+    case "updateUserEmail":
+      if (!param || !param2) {
+        console.error("Error: Both old and new email addresses are required.");
+        break;
+      }
+      await updateUserEmail(param, param2);
       break;
     case "viewModels":
       await viewModels();
@@ -317,7 +372,7 @@ const param = process.argv[3]; // Capture email if needed
       break;
     case "deleteUser":
       if (!param) {
-        console.error("Error: username is required.");
+        console.error("Error: email is required.");
         break;
       }
       await deleteUser(param);
@@ -353,9 +408,9 @@ const param = process.argv[3]; // Capture email if needed
       break;
     default:
       console.log(
-        'No valid function specified. Use viewUsers, viewModels, userVerReset <email>, modelsToJson, deleteModelById <id>, resetModelHeldVersion <id>, getModelByName "<name>", deleteUser "<email>", or sendJsonToDB.'
+        "No valid function specified. Use viewUsers, findUserByEmail <email>, updateUserEmail <oldEmail> <newEmail>, viewModels, userVerReset <email>, modelsToJson, deleteModelById <id>, resetModelHeldVersion <id>, getModelByName <name>, deleteUser <email>, or sendJsonToDB."
       );
   }
 
-  await sql.end(); // Close the SQL connection after all operations
+  await sql.end();
 })();
