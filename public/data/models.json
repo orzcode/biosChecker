@@ -842,8 +842,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870E%20Taichi",
     "biospage": "https://www.asrock.com/mb/amd/X870E%20Taichi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.70",
+    "helddate": "2026/12/7",
     "release": null
   },
   {
@@ -930,8 +930,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870%20Pro%20RS",
     "biospage": "https://www.asrock.com/mb/amd/X870%20Pro%20RS/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/7",
+    "heldversion": "4.70",
+    "helddate": "2026/12/8",
     "release": null
   },
   {
@@ -952,8 +952,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870E%20Taichi%20Lite",
     "biospage": "https://www.asrock.com/mb/amd/X870E%20Taichi%20Lite/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.70",
+    "helddate": "2026/12/7",
     "release": null
   },
   {
@@ -963,8 +963,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870%20Pro%20RS%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/X870%20Pro%20RS%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/7",
+    "heldversion": "4.70",
+    "helddate": "2026/12/8",
     "release": null
   },
   {
@@ -1007,8 +1007,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850%20Steel%20Legend%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/B850%20Steel%20Legend%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/7",
+    "heldversion": "4.70",
+    "helddate": "2026/12/7",
     "release": null
   },
   {
@@ -1084,8 +1084,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850%20Riptide%20WiFi",
     "biospage": "https://pg.asrock.com/mb/amd/B850%20Riptide%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/7",
+    "heldversion": "4.70",
+    "helddate": "2026/12/7",
     "release": null
   },
   {
@@ -1150,8 +1150,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850%20LiveMixer%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/B850%20LiveMixer%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/8",
+    "heldversion": "4.70",
+    "helddate": "2026/12/7",
     "release": null
   },
   {
@@ -3240,8 +3240,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870%20Nova%20WiFi",
     "biospage": "https://pg.asrock.com/mb/amd/X870%20Nova%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.70",
+    "helddate": "2026/12/8",
     "release": "2025/6/17"
   },
   {
@@ -3273,8 +3273,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870%20Pro-A%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/X870%20Pro-A%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/7",
+    "heldversion": "4.70",
+    "helddate": "2026/12/8",
     "release": "2025/6/17"
   },
   {
@@ -3295,8 +3295,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870%20Taichi%20Creator",
     "biospage": "https://www.asrock.com/mb/amd/X870%20Taichi%20Creator/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.70",
+    "helddate": "2026/12/7",
     "release": "2025/7/18"
   },
   {
@@ -3339,8 +3339,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850%20Challenger%20WiFi%20White",
     "biospage": "https://www.asrock.com/mb/amd/B850%20Challenger%20WiFi%20White/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/8",
+    "heldversion": "4.70",
+    "helddate": "2026/12/7",
     "release": "2025/7/9"
   },
   {
@@ -3405,8 +3405,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850%20Challenger%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/B850%20Challenger%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/8",
+    "heldversion": "4.70",
+    "helddate": "2026/12/7",
     "release": "2025/7/9"
   },
   {
@@ -3474,17 +3474,6 @@
     "heldversion": "3.40",
     "helddate": "2026/9/30",
     "release": "2025/9/11"
-  },
-  {
-    "id": "mobo_mfjbqlbqm2cxg8",
-    "model": "X600M-STX R2.0",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/X600M-STX%20R2.0",
-    "biospage": "https://www.asrock.com/mb/amd/X600M-STX%20R2.0/bios.html",
-    "heldversion": "1.33",
-    "helddate": "2026/9/10",
-    "release": "2025/7/21"
   },
   {
     "id": "mobo_ml3e72rnvnkmna",
@@ -3619,6 +3608,17 @@
     "release": "2025/9/2"
   },
   {
+    "id": "mobo_mfjbqlbqm2cxg8",
+    "model": "X600M-STX R2.0",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/X600M-STX%20R2.0",
+    "biospage": "https://www.asrock.com/mb/amd/X600M-STX%20R2.0/bios.html",
+    "heldversion": "1.33",
+    "helddate": "2026/9/10",
+    "release": "2025/7/21"
+  },
+  {
     "id": "mobo_m68rfcv2sd7gzi",
     "model": "B850M Pro RS WiFi",
     "maker": "AMD",
@@ -3680,8 +3680,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870E%20Challenger%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/X870E%20Challenger%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.70",
+    "helddate": "2026/12/8",
     "release": "2026/2/26"
   },
   {
@@ -3724,8 +3724,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870E%20Challenger%20WiFi%20White",
     "biospage": "https://www.asrock.com/mb/amd/X870E%20Challenger%20WiFi%20White/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.70",
+    "helddate": "2026/12/8",
     "release": "2026/2/26"
   },
   {
@@ -3790,8 +3790,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850%20Rock%20WiFi%207",
     "biospage": "https://www.asrock.com/mb/amd/B850%20Rock%20WiFi%207/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/8",
+    "heldversion": "4.70",
+    "helddate": "2026/12/7",
     "release": "2026/1/15"
   },
   {
@@ -4109,8 +4109,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X870E%20Nova%20WiFi",
     "biospage": "https://pg.asrock.com/mb/amd/X870E%20Nova%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.70",
+    "helddate": "2026/12/8",
     "release": null
   },
   {
