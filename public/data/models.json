@@ -281,8 +281,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/Z790%20Steel%20Legend%20WiFi",
     "biospage": "https://www.asrock.com/mb/intel/Z790%20Steel%20Legend%20WiFi/bios.html",
-    "heldversion": "22.02",
-    "helddate": "2026/6/29",
+    "heldversion": "23.01",
+    "helddate": "2026/12/14",
     "release": null
   },
   {
@@ -633,8 +633,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/Z790%20Lightning%20WiFi",
     "biospage": "https://pg.asrock.com/mb/intel/Z790%20Lightning%20WiFi/bios.html",
-    "heldversion": "13.02",
-    "helddate": "2026/6/29",
+    "heldversion": "14.01",
+    "helddate": "2026/12/14",
     "release": null
   },
   {
@@ -902,6 +902,17 @@
     "release": null
   },
   {
+    "id": "mobo_m68rfcv228ywjr",
+    "model": "B850M Steel Legend WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B850M%20Steel%20Legend%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/B850M%20Steel%20Legend%20WiFi/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/11",
+    "release": null
+  },
+  {
     "id": "mobo_m68rfcv2o5c5z8",
     "model": "H610M-HDV",
     "maker": "Intel",
@@ -1009,17 +1020,6 @@
     "biospage": "https://www.asrock.com/mb/intel/H610M-H2M.2%20D5/bios.html",
     "heldversion": "5.02",
     "helddate": "2025/10/13",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv228ywjr",
-    "model": "B850M Steel Legend WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M%20Steel%20Legend%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/B850M%20Steel%20Legend%20WiFi/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/11",
     "release": null
   },
   {
@@ -1232,6 +1232,17 @@
     "release": null
   },
   {
+    "id": "mobo_m68rfcv2jxjmaw",
+    "model": "B850M Riptide WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B850M%20Riptide%20WiFi",
+    "biospage": "https://pg.asrock.com/mb/amd/B850M%20Riptide%20WiFi/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/11",
+    "release": null
+  },
+  {
     "id": "mobo_m68rfcv2q504kn",
     "model": "B860M Pro RS",
     "maker": "Intel",
@@ -1425,8 +1436,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650M-HDVM.2",
     "biospage": "https://www.asrock.com/mb/amd/B650M-HDVM.2/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/19",
+    "heldversion": "4.70",
+    "helddate": "2026/12/14",
     "release": null
   },
   {
@@ -1515,17 +1526,6 @@
     "biospage": "https://pg.asrock.com/mb/amd/B650M%20PG%20Lightning%20WiFi/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/10",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv2jxjmaw",
-    "model": "B850M Riptide WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M%20Riptide%20WiFi",
-    "biospage": "https://pg.asrock.com/mb/amd/B850M%20Riptide%20WiFi/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/11",
     "release": null
   },
   {
@@ -2998,8 +2998,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/A620AM%20Pro%20RS",
     "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro%20RS/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.71",
+    "helddate": "2026/12/14",
     "release": "2025/3/3"
   },
   {
@@ -3042,8 +3042,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/A620AM%20Pro%20RS%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro%20RS%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.71",
+    "helddate": "2026/12/14",
     "release": "2025/3/3"
   },
   {
@@ -3053,8 +3053,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/A620AM%20Pro-A%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro-A%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.71",
+    "helddate": "2026/12/14",
     "release": "2025/3/3"
   },
   {
@@ -3119,8 +3119,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/A620AM%20Pro-A",
     "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro-A/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/5",
+    "heldversion": "4.71",
+    "helddate": "2026/12/14",
     "release": "2025/3/3"
   },
   {
@@ -3476,15 +3476,15 @@
     "release": "2026/1/5"
   },
   {
-    "id": "mobo_mldeay2l4ryjpb",
-    "model": "B850M Challenger WiFi",
+    "id": "mobo_mn1etp917rsg2g",
+    "model": "X870 Challenger WiFi White",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M%20Challenger%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/B850M%20Challenger%20WiFi/bios.html",
+    "link": "https://asrock.com/mb/amd/X870%20Challenger%20WiFi%20White",
+    "biospage": "https://www.asrock.com/mb/amd/X870%20Challenger%20WiFi%20White/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/11",
-    "release": "2025/12/29"
+    "release": "2026/2/24"
   },
   {
     "id": "mobo_mmrf0xa8myqj08",
@@ -3498,15 +3498,15 @@
     "release": "2026/3/5"
   },
   {
-    "id": "mobo_mn1etp917rsg2g",
-    "model": "X870 Challenger WiFi White",
+    "id": "mobo_mmhefybc0jpln0",
+    "model": "B850M Challenger WiFi White",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/X870%20Challenger%20WiFi%20White",
-    "biospage": "https://www.asrock.com/mb/amd/X870%20Challenger%20WiFi%20White/bios.html",
+    "link": "https://asrock.com/mb/amd/B850M%20Challenger%20WiFi%20White",
+    "biospage": "https://www.asrock.com/mb/amd/B850M%20Challenger%20WiFi%20White/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/11",
-    "release": "2026/2/24"
+    "release": "2026/2/13"
   },
   {
     "id": "mobo_mkjdc5qmh2p0f7",
@@ -3553,6 +3553,17 @@
     "release": "2025/7/21"
   },
   {
+    "id": "mobo_mldeay2l4ryjpb",
+    "model": "B850M Challenger WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B850M%20Challenger%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/B850M%20Challenger%20WiFi/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/11",
+    "release": "2025/12/29"
+  },
+  {
     "id": "mobo_mlned60z0lfqng",
     "model": "H610M COMBO",
     "maker": "Intel",
@@ -3564,15 +3575,15 @@
     "release": "2025/12/12"
   },
   {
-    "id": "mobo_mmhefybc0jpln0",
-    "model": "B850M Challenger WiFi White",
+    "id": "mobo_mldeb369f9qmja",
+    "model": "B850M Challenger",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M%20Challenger%20WiFi%20White",
-    "biospage": "https://www.asrock.com/mb/amd/B850M%20Challenger%20WiFi%20White/bios.html",
+    "link": "https://asrock.com/mb/amd/B850M%20Challenger",
+    "biospage": "https://www.asrock.com/mb/amd/B850M%20Challenger/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/11",
-    "release": "2026/2/13"
+    "release": "2025/12/29"
   },
   {
     "id": "mobo_mophro74an07c6",
@@ -3663,15 +3674,15 @@
     "release": "2026/2/5"
   },
   {
-    "id": "mobo_mldeb369f9qmja",
-    "model": "B850M Challenger",
+    "id": "mobo_mkjddy1eez64ww",
+    "model": "B850M Rock WiFi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M%20Challenger",
-    "biospage": "https://www.asrock.com/mb/amd/B850M%20Challenger/bios.html",
+    "link": "https://asrock.com/mb/amd/B850M%20Rock%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/B850M%20Rock%20WiFi/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/11",
-    "release": "2025/12/29"
+    "release": "2026/1/15"
   },
   {
     "id": "mobo_mq3ky7wb1rziv2",
@@ -3683,17 +3694,6 @@
     "heldversion": "1.00",
     "helddate": "2026/6/1",
     "release": "2026/6/1"
-  },
-  {
-    "id": "mobo_mkjddy1eez64ww",
-    "model": "B850M Rock WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M%20Rock%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/B850M%20Rock%20WiFi/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/11",
-    "release": "2026/1/15"
   },
   {
     "id": "mobo_mn1etue99kb2mm",
@@ -4142,8 +4142,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/Z790I%20Lightning%20WiFi",
     "biospage": "https://pg.asrock.com/mb/intel/Z790I%20Lightning%20WiFi/bios.html",
-    "heldversion": "11.02",
-    "helddate": "2026/6/29",
+    "heldversion": "12.01",
+    "helddate": "2026/12/14",
     "release": null
   }
 ]
