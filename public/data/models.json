@@ -429,6 +429,17 @@
     "release": null
   },
   {
+    "id": "mobo_m68rfcv243pgp9",
+    "model": "Z790 Lightning WiFi",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/Z790%20Lightning%20WiFi",
+    "biospage": "https://pg.asrock.com/mb/intel/Z790%20Lightning%20WiFi/bios.html",
+    "heldversion": "14.01",
+    "helddate": "2026/12/14",
+    "release": null
+  },
+  {
     "id": "mobo_m68rfcv2gewg0c",
     "model": "Z690 Steel Legend WiFi 6E",
     "maker": "Intel",
@@ -627,17 +638,6 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv243pgp9",
-    "model": "Z790 Lightning WiFi",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/Z790%20Lightning%20WiFi",
-    "biospage": "https://pg.asrock.com/mb/intel/Z790%20Lightning%20WiFi/bios.html",
-    "heldversion": "14.01",
-    "helddate": "2026/12/14",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv2iwem80",
     "model": "Z790 Taichi Carrara",
     "maker": "Intel",
@@ -798,8 +798,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850I%20Lightning%20WiFi",
     "biospage": "https://pg.asrock.com/mb/amd/B850I%20Lightning%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/15",
+    "heldversion": "4.70",
+    "helddate": "2026/12/15",
     "release": null
   },
   {
@@ -1276,14 +1276,25 @@
     "release": null
   },
   {
+    "id": "mobo_m68rfcv2ex4uqa",
+    "model": "B650M-HDV/M.2",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B650M-HDVM.2",
+    "biospage": "https://www.asrock.com/mb/amd/B650M-HDVM.2/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/14",
+    "release": null
+  },
+  {
     "id": "mobo_m68rfcv2so0wf5",
     "model": "B650M-H/M.2+",
     "maker": "AMD",
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650M-HM.2+",
     "biospage": "https://www.asrock.com/mb/amd/B650M-HM.2+/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/20",
+    "heldversion": "4.70",
+    "helddate": "2026/12/15",
     "release": null
   },
   {
@@ -1370,8 +1381,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/A620M-HDVM.2+",
     "biospage": "https://www.asrock.com/mb/amd/A620M-HDVM.2+/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/20",
+    "heldversion": "4.70",
+    "helddate": "2026/12/15",
     "release": null
   },
   {
@@ -1430,17 +1441,6 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2ex4uqa",
-    "model": "B650M-HDV/M.2",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650M-HDVM.2",
-    "biospage": "https://www.asrock.com/mb/amd/B650M-HDVM.2/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/14",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv2iqxvhn",
     "model": "X570 Taichi Razer Edition",
     "maker": "AMD",
@@ -1469,8 +1469,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/A620I%20Lightning%20WiFi",
     "biospage": "https://pg.asrock.com/mb/amd/A620I%20Lightning%20WiFi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/23",
+    "heldversion": "4.70",
+    "helddate": "2026/12/15",
     "release": null
   },
   {
@@ -1502,8 +1502,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650M-HM.2+%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/B650M-HM.2+%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/20",
+    "heldversion": "4.70",
+    "helddate": "2026/12/15",
     "release": null
   },
   {
@@ -2635,8 +2635,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/Z790%20Pro%20RSD4",
     "biospage": "https://www.asrock.com/mb/intel/Z790%20Pro%20RSD4/bios.html",
-    "heldversion": "17.01",
-    "helddate": "2026/6/26",
+    "heldversion": "18.03",
+    "helddate": "2026/12/14",
     "release": null
   },
   {
@@ -2976,8 +2976,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/A620AM-HVS",
     "biospage": "https://www.asrock.com/mb/amd/A620AM-HVS/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/21",
+    "heldversion": "4.71",
+    "helddate": "2026/12/15",
     "release": "2025/2/26"
   },
   {
@@ -2992,12 +2992,12 @@
     "release": null
   },
   {
-    "id": "mobo_m9p9uh5dxqwxwu",
-    "model": "A620AM Pro RS",
+    "id": "mobo_m9p9unkm21jwrf",
+    "model": "A620AM Pro-A WiFi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AM%20Pro%20RS",
-    "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro%20RS/bios.html",
+    "link": "https://asrock.com/mb/amd/A620AM%20Pro-A%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro-A%20WiFi/bios.html",
     "heldversion": "4.71",
     "helddate": "2026/12/14",
     "release": "2025/3/3"
@@ -3036,23 +3036,12 @@
     "release": null
   },
   {
-    "id": "mobo_m9p9uapwhn7umo",
-    "model": "A620AM Pro RS WiFi",
+    "id": "mobo_m9p9utw2j0k8s1",
+    "model": "A620AM Pro-A",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AM%20Pro%20RS%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro%20RS%20WiFi/bios.html",
-    "heldversion": "4.71",
-    "helddate": "2026/12/14",
-    "release": "2025/3/3"
-  },
-  {
-    "id": "mobo_m9p9unkm21jwrf",
-    "model": "A620AM Pro-A WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AM%20Pro-A%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro-A%20WiFi/bios.html",
+    "link": "https://asrock.com/mb/amd/A620AM%20Pro-A",
+    "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro-A/bios.html",
     "heldversion": "4.71",
     "helddate": "2026/12/14",
     "release": "2025/3/3"
@@ -3113,17 +3102,6 @@
     "release": "2025/2/26"
   },
   {
-    "id": "mobo_m9p9utw2j0k8s1",
-    "model": "A620AM Pro-A",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AM%20Pro-A",
-    "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro-A/bios.html",
-    "heldversion": "4.71",
-    "helddate": "2026/12/14",
-    "release": "2025/3/3"
-  },
-  {
     "id": "mobo_m8bhibtmk2h5mj",
     "model": "B650 PG Lightning WiFi",
     "maker": "AMD",
@@ -3141,8 +3119,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B840M-HVS",
     "biospage": "https://www.asrock.com/mb/amd/B840M-HVS/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/21",
+    "heldversion": "4.71",
+    "helddate": "2026/12/15",
     "release": "2025/2/26"
   },
   {
@@ -3267,6 +3245,17 @@
     "release": null
   },
   {
+    "id": "mobo_m9p9uh5dxqwxwu",
+    "model": "A620AM Pro RS",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/A620AM%20Pro%20RS",
+    "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro%20RS/bios.html",
+    "heldversion": "4.71",
+    "helddate": "2026/12/14",
+    "release": "2025/3/3"
+  },
+  {
     "id": "mobo_m8cei4v6ycmn7j",
     "model": "B650M Pro X3D WiFi",
     "maker": "AMD",
@@ -3298,6 +3287,17 @@
     "heldversion": "4.60[Beta]",
     "helddate": "2026/11/6",
     "release": "2025/5/22"
+  },
+  {
+    "id": "mobo_m9p9uapwhn7umo",
+    "model": "A620AM Pro RS WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/A620AM%20Pro%20RS%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/A620AM%20Pro%20RS%20WiFi/bios.html",
+    "heldversion": "4.71",
+    "helddate": "2026/12/14",
+    "release": "2025/3/3"
   },
   {
     "id": "mobo_mdz6ctahbo7hqz",
@@ -3647,8 +3647,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650M%20Pro-A%20Gen5",
     "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro-A%20Gen5/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/20",
+    "heldversion": "4.70",
+    "helddate": "2026/12/15",
     "release": "2026/4/23"
   },
   {
@@ -3867,8 +3867,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650M%20Pro-A%20Gen5%20WiFi%206E",
     "biospage": "https://www.asrock.com/mb/amd/B650M%20Pro-A%20Gen5%20WiFi%206E/bios.html",
-    "heldversion": "4.61",
-    "helddate": "2026/10/20",
+    "heldversion": "4.70",
+    "helddate": "2026/12/15",
     "release": "2026/10/7"
   },
   {
@@ -4109,8 +4109,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650I%20Lightning%20WiFi",
     "biospage": "https://pg.asrock.com/mb/amd/B650I%20Lightning%20WiFi/bios.html",
-    "heldversion": "4.60[Beta]",
-    "helddate": "2026/11/6",
+    "heldversion": "4.70",
+    "helddate": "2026/12/15",
     "release": null
   },
   {
