@@ -963,8 +963,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X670E%20Taichi",
     "biospage": "https://www.asrock.com/mb/amd/X670E%20Taichi/bios.html",
-    "heldversion": "4.60[Beta]",
-    "helddate": "2026/11/6",
+    "heldversion": "4.70",
+    "helddate": "2026/12/17",
     "release": null
   },
   {
@@ -1326,8 +1326,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X670E%20Taichi%20Carrara",
     "biospage": "https://www.asrock.com/mb/amd/X670E%20Taichi%20Carrara/bios.html",
-    "heldversion": "4.41",
-    "helddate": "2026/6/30",
+    "heldversion": "4.70",
+    "helddate": "2026/12/17",
     "release": null
   },
   {
@@ -1364,12 +1364,12 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2d1t9ha",
-    "model": "B650 Pro RS",
+    "id": "mobo_m68rfcv2cfn8nx",
+    "model": "B650 Pro RS WiFi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650%20Pro%20RS",
-    "biospage": "https://www.asrock.com/mb/amd/B650%20Pro%20RS/bios.html",
+    "link": "https://asrock.com/mb/amd/B650%20Pro%20RS%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/B650%20Pro%20RS%20WiFi/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/16",
     "release": null
@@ -1430,17 +1430,6 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2cfn8nx",
-    "model": "B650 Pro RS WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650%20Pro%20RS%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/B650%20Pro%20RS%20WiFi/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/16",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv2tm6bvq",
     "model": "Z790 LiveMixer",
     "maker": "Intel",
@@ -1448,6 +1437,17 @@
     "link": "https://asrock.com/mb/intel/Z790%20LiveMixer",
     "biospage": "https://www.asrock.com/mb/intel/Z790%20LiveMixer/bios.html",
     "heldversion": "25.01",
+    "helddate": "2026/12/16",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2f48962",
+    "model": "A620M-HDVP",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/A620M-HDVP",
+    "biospage": "https://www.asrock.com/mb/amd/A620M-HDVP/bios.html",
+    "heldversion": "4.70",
     "helddate": "2026/12/16",
     "release": null
   },
@@ -1474,12 +1474,12 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2f48962",
-    "model": "A620M-HDVP",
+    "id": "mobo_m68rfcv2d1t9ha",
+    "model": "B650 Pro RS",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620M-HDVP",
-    "biospage": "https://www.asrock.com/mb/amd/A620M-HDVP/bios.html",
+    "link": "https://asrock.com/mb/amd/B650%20Pro%20RS",
+    "biospage": "https://www.asrock.com/mb/amd/B650%20Pro%20RS/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/16",
     "release": null
@@ -2970,6 +2970,17 @@
     "release": null
   },
   {
+    "id": "mobo_m9p9v6qnvnduu8",
+    "model": "A620AM-X WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/A620AM-X%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/A620AM-X%20WiFi/bios.html",
+    "heldversion": "4.71",
+    "helddate": "2026/12/16",
+    "release": "2025/2/26"
+  },
+  {
     "id": "mobo_m68rfcv24fax9j",
     "model": "X570 Phantom Gaming 4 WiFi ax",
     "maker": "AMD",
@@ -2998,8 +3009,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850M%20Pro%20Plus%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/B850M%20Pro%20Plus%20WiFi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/13",
+    "heldversion": "4.70",
+    "helddate": "2026/12/17",
     "release": "2025/5/15"
   },
   {
@@ -3091,15 +3102,15 @@
     "release": null
   },
   {
-    "id": "mobo_m9p9vd2ntwi395",
-    "model": "A620AM-X",
+    "id": "mobo_mdz6ctahbo7hqz",
+    "model": "X870 LiveMixer WiFi",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AM-X",
-    "biospage": "https://www.asrock.com/mb/amd/A620AM-X/bios.html",
-    "heldversion": "4.71",
+    "link": "https://asrock.com/mb/amd/X870%20LiveMixer%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/X870%20LiveMixer%20WiFi/bios.html",
+    "heldversion": "4.70",
     "helddate": "2026/12/16",
-    "release": "2025/2/26"
+    "release": "2025/6/17"
   },
   {
     "id": "mobo_m9p9u4d9icg3wc",
@@ -3166,17 +3177,6 @@
     "heldversion": "10.70",
     "helddate": "2026/9/15",
     "release": null
-  },
-  {
-    "id": "mobo_m9p9v6qnvnduu8",
-    "model": "A620AM-X WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AM-X%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/A620AM-X%20WiFi/bios.html",
-    "heldversion": "4.71",
-    "helddate": "2026/12/16",
-    "release": "2025/2/26"
   },
   {
     "id": "mobo_mdz6dbb6iamzcp",
@@ -3300,15 +3300,15 @@
     "release": "2025/3/3"
   },
   {
-    "id": "mobo_mdz6ctahbo7hqz",
-    "model": "X870 LiveMixer WiFi",
+    "id": "mobo_m9p9vd2ntwi395",
+    "model": "A620AM-X",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/X870%20LiveMixer%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/X870%20LiveMixer%20WiFi/bios.html",
-    "heldversion": "4.70",
+    "link": "https://asrock.com/mb/amd/A620AM-X",
+    "biospage": "https://www.asrock.com/mb/amd/A620AM-X/bios.html",
+    "heldversion": "4.71",
     "helddate": "2026/12/16",
-    "release": "2025/6/17"
+    "release": "2025/2/26"
   },
   {
     "id": "mobo_mbnai5ckfqn100",
@@ -3586,17 +3586,6 @@
     "release": "2025/12/29"
   },
   {
-    "id": "mobo_mophro74an07c6",
-    "model": "X870E Taichi White",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/X870E%20Taichi%20White",
-    "biospage": "https://www.asrock.com/mb/amd/X870E%20Taichi%20White/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/16",
-    "release": "2026/4/30"
-  },
-  {
     "id": "mobo_mmrf12dp242kv4",
     "model": "B550M Pro-A",
     "maker": "AMD",
@@ -3639,6 +3628,17 @@
     "heldversion": "3.02",
     "helddate": "2026/7/14",
     "release": "2025/9/30"
+  },
+  {
+    "id": "mobo_mophro74an07c6",
+    "model": "X870E Taichi White",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/X870E%20Taichi%20White",
+    "biospage": "https://www.asrock.com/mb/amd/X870E%20Taichi%20White/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/16",
+    "release": "2026/4/30"
   },
   {
     "id": "mobo_mkjddsvq1zs7tb",
@@ -3771,28 +3771,6 @@
     "heldversion": "1.40",
     "helddate": "2026/8/28",
     "release": "2026/6/10"
-  },
-  {
-    "id": "mobo_mrrjcek2xtvsdl",
-    "model": "A620AM-P",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AM-P",
-    "biospage": "https://www.asrock.com/mb/amd/A620AM-P/bios.html",
-    "heldversion": "4.71",
-    "helddate": "2026/12/16",
-    "release": "2026/7/1"
-  },
-  {
-    "id": "mobo_mtfquflf5tmawq",
-    "model": "A620AM-P WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AM-P%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/A620AM-P%20WiFi/bios.html",
-    "heldversion": "4.71",
-    "helddate": "2026/12/16",
-    "release": "2026/7/20"
   },
   {
     "id": "mobo_mtfqukm23dd7i7",
@@ -4002,6 +3980,28 @@
     "heldversion": "4.70",
     "helddate": "2026/12/15",
     "release": "2026/10/7"
+  },
+  {
+    "id": "mobo_mrrjcek2xtvsdl",
+    "model": "A620AM-P",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/A620AM-P",
+    "biospage": "https://www.asrock.com/mb/amd/A620AM-P/bios.html",
+    "heldversion": "4.71",
+    "helddate": "2026/12/16",
+    "release": "2026/7/1"
+  },
+  {
+    "id": "mobo_mtfquflf5tmawq",
+    "model": "A620AM-P WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/A620AM-P%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/A620AM-P%20WiFi/bios.html",
+    "heldversion": "4.71",
+    "helddate": "2026/12/16",
+    "release": "2026/7/20"
   },
   {
     "id": "mobo_m68rfcv2uhettz",
