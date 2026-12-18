@@ -957,17 +957,6 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2u9j6wi",
-    "model": "X670E Taichi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/X670E%20Taichi",
-    "biospage": "https://www.asrock.com/mb/amd/X670E%20Taichi/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/17",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv2qeqoxf",
     "model": "X670E Pro RS",
     "maker": "AMD",
@@ -1020,6 +1009,17 @@
     "biospage": "https://www.asrock.com/mb/intel/H610M-H2M.2%20D5/bios.html",
     "heldversion": "5.02",
     "helddate": "2025/10/13",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2u9j6wi",
+    "model": "X670E Taichi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/X670E%20Taichi",
+    "biospage": "https://www.asrock.com/mb/amd/X670E%20Taichi/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/17",
     "release": null
   },
   {
@@ -1320,17 +1320,6 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv290tl59",
-    "model": "X670E Taichi Carrara",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/X670E%20Taichi%20Carrara",
-    "biospage": "https://www.asrock.com/mb/amd/X670E%20Taichi%20Carrara/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/17",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv29qdt1r",
     "model": "A620M Pro RS",
     "maker": "AMD",
@@ -1471,6 +1460,17 @@
     "biospage": "https://www.asrock.com/mb/amd/X570%20Taichi%20Razer%20Edition/bios.html",
     "heldversion": "5.81[Beta]",
     "helddate": "2026/9/24",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv290tl59",
+    "model": "X670E Taichi Carrara",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/X670E%20Taichi%20Carrara",
+    "biospage": "https://www.asrock.com/mb/amd/X670E%20Taichi%20Carrara/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/17",
     "release": null
   },
   {
@@ -2294,8 +2294,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/Z790%20Nova%20WiFi",
     "biospage": "https://pg.asrock.com/mb/intel/Z790%20Nova%20WiFi/bios.html",
-    "heldversion": "11.01",
-    "helddate": "2026/6/26",
+    "heldversion": "12.02",
+    "helddate": "2026/12/18",
     "release": null
   },
   {
@@ -3003,17 +3003,6 @@
     "release": "2025/3/3"
   },
   {
-    "id": "mobo_mata7gtv1nnceg",
-    "model": "B850M Pro Plus WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M%20Pro%20Plus%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/B850M%20Pro%20Plus%20WiFi/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/17",
-    "release": "2025/5/15"
-  },
-  {
     "id": "mobo_m8sa6f81674xyp",
     "model": "B850M-X R2.0",
     "maker": "AMD",
@@ -3133,6 +3122,17 @@
     "heldversion": "4.43",
     "helddate": "2026/7/17",
     "release": null
+  },
+  {
+    "id": "mobo_mata7gtv1nnceg",
+    "model": "B850M Pro Plus WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B850M%20Pro%20Plus%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/B850M%20Pro%20Plus%20WiFi/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/17",
+    "release": "2025/5/15"
   },
   {
     "id": "mobo_mata7n8pzbmdwx",
@@ -3548,8 +3548,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X600M-STX%20R2.0",
     "biospage": "https://www.asrock.com/mb/amd/X600M-STX%20R2.0/bios.html",
-    "heldversion": "1.33",
-    "helddate": "2026/9/10",
+    "heldversion": "1.40",
+    "helddate": "2026/12/18",
     "release": "2025/7/21"
   },
   {
