@@ -2288,17 +2288,6 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2ghaqb7",
-    "model": "Z790 Nova WiFi",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/Z790%20Nova%20WiFi",
-    "biospage": "https://pg.asrock.com/mb/intel/Z790%20Nova%20WiFi/bios.html",
-    "heldversion": "12.02",
-    "helddate": "2026/12/18",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv2fdxsa9",
     "model": "X370 Taichi",
     "maker": "AMD",
@@ -2307,6 +2296,17 @@
     "biospage": "https://www.asrock.com/mb/amd/X370%20Taichi/bios.html",
     "heldversion": "10.50",
     "helddate": "2026/4/8",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2ghaqb7",
+    "model": "Z790 Nova WiFi",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/Z790%20Nova%20WiFi",
+    "biospage": "https://pg.asrock.com/mb/intel/Z790%20Nova%20WiFi/bios.html",
+    "heldversion": "12.02",
+    "helddate": "2026/12/18",
     "release": null
   },
   {
@@ -3317,8 +3317,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/A620AI%20WiFi",
     "biospage": "https://www.asrock.com/mb/amd/A620AI%20WiFi/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/21",
+    "heldversion": "4.71",
+    "helddate": "2026/12/21",
     "release": "2025/6/5"
   },
   {
@@ -3542,17 +3542,6 @@
     "release": "2025/9/2"
   },
   {
-    "id": "mobo_mfjbqlbqm2cxg8",
-    "model": "X600M-STX R2.0",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/X600M-STX%20R2.0",
-    "biospage": "https://www.asrock.com/mb/amd/X600M-STX%20R2.0/bios.html",
-    "heldversion": "1.40",
-    "helddate": "2026/12/18",
-    "release": "2025/7/21"
-  },
-  {
     "id": "mobo_mldeay2l4ryjpb",
     "model": "B850M Challenger WiFi",
     "maker": "AMD",
@@ -3584,6 +3573,17 @@
     "heldversion": "4.70",
     "helddate": "2026/12/11",
     "release": "2025/12/29"
+  },
+  {
+    "id": "mobo_mfjbqlbqm2cxg8",
+    "model": "X600M-STX R2.0",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/X600M-STX%20R2.0",
+    "biospage": "https://www.asrock.com/mb/amd/X600M-STX%20R2.0/bios.html",
+    "heldversion": "1.40",
+    "helddate": "2026/12/18",
+    "release": "2025/7/21"
   },
   {
     "id": "mobo_mmrf12dp242kv4",
