@@ -259,8 +259,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/B760%20Pro%20RS%20WiFi",
     "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RS%20WiFi/bios.html",
-    "heldversion": "12.02",
-    "helddate": "2026/7/7",
+    "heldversion": "13.01",
+    "helddate": "2026/12/22",
     "release": null
   },
   {
@@ -358,8 +358,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/B760%20Pro%20RS%20WiFi%20White",
     "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RS%20WiFi%20White/bios.html",
-    "heldversion": "6.02",
-    "helddate": "2026/7/7",
+    "heldversion": "7.01",
+    "helddate": "2026/12/22",
     "release": null
   },
   {
@@ -2613,8 +2613,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/B760%20Pro%20RS",
     "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RS/bios.html",
-    "heldversion": "14.02",
-    "helddate": "2026/7/7",
+    "heldversion": "15.01",
+    "helddate": "2026/12/22",
     "release": null
   },
   {
@@ -3179,6 +3179,17 @@
     "release": null
   },
   {
+    "id": "mobo_mbnai5ckfqn100",
+    "model": "A620AI WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/A620AI%20WiFi",
+    "biospage": "https://www.asrock.com/mb/amd/A620AI%20WiFi/bios.html",
+    "heldversion": "4.71",
+    "helddate": "2026/12/21",
+    "release": "2025/6/5"
+  },
+  {
     "id": "mobo_mdz6dbb6iamzcp",
     "model": "B850 Challenger WiFi White",
     "maker": "AMD",
@@ -3309,17 +3320,6 @@
     "heldversion": "4.71",
     "helddate": "2026/12/16",
     "release": "2025/2/26"
-  },
-  {
-    "id": "mobo_mbnai5ckfqn100",
-    "model": "A620AI WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/A620AI%20WiFi",
-    "biospage": "https://www.asrock.com/mb/amd/A620AI%20WiFi/bios.html",
-    "heldversion": "4.71",
-    "helddate": "2026/12/21",
-    "release": "2025/6/5"
   },
   {
     "id": "mobo_mdz6dnwbosagxm",
