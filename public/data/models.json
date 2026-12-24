@@ -253,13 +253,13 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2obgozc",
-    "model": "B760 Pro RS WiFi",
+    "id": "mobo_m68rfcv2fokvus",
+    "model": "B760 Pro RS WiFi White",
     "maker": "Intel",
     "socket": "1700",
-    "link": "https://asrock.com/mb/intel/B760%20Pro%20RS%20WiFi",
-    "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RS%20WiFi/bios.html",
-    "heldversion": "13.01",
+    "link": "https://asrock.com/mb/intel/B760%20Pro%20RS%20WiFi%20White",
+    "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RS%20WiFi%20White/bios.html",
+    "heldversion": "7.01",
     "helddate": "2026/12/22",
     "release": null
   },
@@ -272,6 +272,17 @@
     "biospage": "https://pg.asrock.com/mb/intel/Z890I%20Nova%20WiFi/bios.html",
     "heldversion": "3.40",
     "helddate": "2026/9/22",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2obgozc",
+    "model": "B760 Pro RS WiFi",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760%20Pro%20RS%20WiFi",
+    "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RS%20WiFi/bios.html",
+    "heldversion": "13.01",
+    "helddate": "2026/12/22",
     "release": null
   },
   {
@@ -349,17 +360,6 @@
     "biospage": "https://www.asrock.com/mb/intel/B760M-HDVP/bios.html",
     "heldversion": "14.02",
     "helddate": "2026/7/15",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv2fokvus",
-    "model": "B760 Pro RS WiFi White",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/B760%20Pro%20RS%20WiFi%20White",
-    "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RS%20WiFi%20White/bios.html",
-    "heldversion": "7.01",
-    "helddate": "2026/12/22",
     "release": null
   },
   {
@@ -1348,8 +1348,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650E%20Taichi",
     "biospage": "https://www.asrock.com/mb/amd/B650E%20Taichi/bios.html",
-    "heldversion": "4.60[Beta]",
-    "helddate": "2026/11/6",
+    "heldversion": "4.70",
+    "helddate": "2026/12/24",
     "release": null
   },
   {
@@ -1403,8 +1403,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650E%20Taichi%20Lite",
     "biospage": "https://www.asrock.com/mb/amd/B650E%20Taichi%20Lite/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/22",
+    "heldversion": "4.70",
+    "helddate": "2026/12/24",
     "release": null
   },
   {
@@ -2607,17 +2607,6 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2cmtly4",
-    "model": "B760 Pro RS",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/B760%20Pro%20RS",
-    "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RS/bios.html",
-    "heldversion": "15.01",
-    "helddate": "2026/12/22",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv2k6vc1c",
     "model": "B860 Lightning WiFi",
     "maker": "Intel",
@@ -2626,6 +2615,17 @@
     "biospage": "https://pg.asrock.com/mb/intel/B860%20Lightning%20WiFi/bios.html",
     "heldversion": "3.40",
     "helddate": "2026/9/22",
+    "release": null
+  },
+  {
+    "id": "mobo_m68rfcv2cmtly4",
+    "model": "B760 Pro RS",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760%20Pro%20RS",
+    "biospage": "https://www.asrock.com/mb/intel/B760%20Pro%20RS/bios.html",
+    "heldversion": "15.01",
+    "helddate": "2026/12/22",
     "release": null
   },
   {
