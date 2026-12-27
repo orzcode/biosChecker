@@ -4145,5 +4145,27 @@
     "heldversion": "4.70",
     "helddate": "2026/12/15",
     "release": null
+  },
+  {
+    "id": "mobo_my5uuwd3pn1paq",
+    "model": "B760M Pro RS/D4 Gen5 WiFi",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5%20WiFi",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5%20WiFi/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/12/23",
+    "release": "2026/12/23"
+  },
+  {
+    "id": "mobo_my5uv1c3hqaifw",
+    "model": "B760M Pro RS/D4 Gen5",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/12/23",
+    "release": "2026/12/23"
   }
 ]
