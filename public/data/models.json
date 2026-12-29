@@ -792,6 +792,17 @@
     "release": null
   },
   {
+    "id": "mobo_m68rfcv2c5hmsi",
+    "model": "H610M-HDV/M.2 R2.0",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/H610M-HDVM.2%20R2.0",
+    "biospage": "https://www.asrock.com/mb/intel/H610M-HDVM.2%20R2.0/bios.html",
+    "heldversion": "12.01",
+    "helddate": "2026/12/28",
+    "release": null
+  },
+  {
     "id": "mobo_m68rfcv2mq5378",
     "model": "H610M/ac",
     "maker": "Intel",
@@ -957,6 +968,17 @@
     "release": null
   },
   {
+    "id": "mobo_m68rfcv2egct3a",
+    "model": "H610M-HVS/M.2 R2.0",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/H610M-HVSM.2%20R2.0",
+    "biospage": "https://www.asrock.com/mb/intel/H610M-HVSM.2%20R2.0/bios.html",
+    "heldversion": "12.01",
+    "helddate": "2026/12/28",
+    "release": null
+  },
+  {
     "id": "mobo_m68rfcv2qeqoxf",
     "model": "X670E Pro RS",
     "maker": "AMD",
@@ -1034,17 +1056,6 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2c5hmsi",
-    "model": "H610M-HDV/M.2 R2.0",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/H610M-HDVM.2%20R2.0",
-    "biospage": "https://www.asrock.com/mb/intel/H610M-HDVM.2%20R2.0/bios.html",
-    "heldversion": "12.01",
-    "helddate": "2026/12/28",
-    "release": null
-  },
-  {
     "id": "mobo_m68rfcv2iljqwv",
     "model": "X670E Steel Legend",
     "maker": "AMD",
@@ -1064,17 +1075,6 @@
     "biospage": "https://www.asrock.com/mb/amd/X870E%20Taichi/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/7",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv2egct3a",
-    "model": "H610M-HVS/M.2 R2.0",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/H610M-HVSM.2%20R2.0",
-    "biospage": "https://www.asrock.com/mb/intel/H610M-HVSM.2%20R2.0/bios.html",
-    "heldversion": "12.01",
-    "helddate": "2026/12/28",
     "release": null
   },
   {
@@ -3141,8 +3141,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B850M-A",
     "biospage": "https://www.asrock.com/mb/amd/B850M-A/bios.html",
-    "heldversion": "4.60",
-    "helddate": "2026/10/29",
+    "heldversion": "4.70",
+    "helddate": "2026/12/29",
     "release": "2025/4/24"
   },
   {
