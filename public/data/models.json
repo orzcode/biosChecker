@@ -1040,8 +1040,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/H610M-HDVM.2%20R2.0",
     "biospage": "https://www.asrock.com/mb/intel/H610M-HDVM.2%20R2.0/bios.html",
-    "heldversion": "11.01",
-    "helddate": "2025/10/7",
+    "heldversion": "12.01",
+    "helddate": "2026/12/28",
     "release": null
   },
   {
@@ -1073,8 +1073,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/H610M-HVSM.2%20R2.0",
     "biospage": "https://www.asrock.com/mb/intel/H610M-HVSM.2%20R2.0/bios.html",
-    "heldversion": "11.01",
-    "helddate": "2025/10/7",
+    "heldversion": "12.01",
+    "helddate": "2026/12/28",
     "release": null
   },
   {
@@ -1320,6 +1320,17 @@
     "release": null
   },
   {
+    "id": "mobo_m68rfcv2c0u8ux",
+    "model": "B650E Taichi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B650E%20Taichi",
+    "biospage": "https://www.asrock.com/mb/amd/B650E%20Taichi/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/24",
+    "release": null
+  },
+  {
     "id": "mobo_m68rfcv29qdt1r",
     "model": "A620M Pro RS",
     "maker": "AMD",
@@ -1342,12 +1353,12 @@
     "release": null
   },
   {
-    "id": "mobo_m68rfcv2c0u8ux",
-    "model": "B650E Taichi",
+    "id": "mobo_m68rfcv2hzznhz",
+    "model": "B650E Taichi Lite",
     "maker": "AMD",
     "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650E%20Taichi",
-    "biospage": "https://www.asrock.com/mb/amd/B650E%20Taichi/bios.html",
+    "link": "https://asrock.com/mb/amd/B650E%20Taichi%20Lite",
+    "biospage": "https://www.asrock.com/mb/amd/B650E%20Taichi%20Lite/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/24",
     "release": null
@@ -1394,17 +1405,6 @@
     "biospage": "https://www.asrock.com/mb/amd/B650M-HM.2+/bios.html",
     "heldversion": "4.70",
     "helddate": "2026/12/15",
-    "release": null
-  },
-  {
-    "id": "mobo_m68rfcv2hzznhz",
-    "model": "B650E Taichi Lite",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650E%20Taichi%20Lite",
-    "biospage": "https://www.asrock.com/mb/amd/B650E%20Taichi%20Lite/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/24",
     "release": null
   },
   {
@@ -3773,6 +3773,28 @@
     "release": "2026/6/10"
   },
   {
+    "id": "mobo_my5uuwd3pn1paq",
+    "model": "B760M Pro RS/D4 Gen5 WiFi",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5%20WiFi",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5%20WiFi/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/12/23",
+    "release": "2026/12/23"
+  },
+  {
+    "id": "mobo_my5uv1c3hqaifw",
+    "model": "B760M Pro RS/D4 Gen5",
+    "maker": "Intel",
+    "socket": "1700",
+    "link": "https://asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5",
+    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5/bios.html",
+    "heldversion": "1.07",
+    "helddate": "2026/12/23",
+    "release": "2026/12/23"
+  },
+  {
     "id": "mobo_mtfqukm23dd7i7",
     "model": "B550M Pro-A WiFi 6E",
     "maker": "AMD",
@@ -4145,27 +4167,5 @@
     "heldversion": "4.70",
     "helddate": "2026/12/15",
     "release": null
-  },
-  {
-    "id": "mobo_my5uuwd3pn1paq",
-    "model": "B760M Pro RS/D4 Gen5 WiFi",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5%20WiFi",
-    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5%20WiFi/bios.html",
-    "heldversion": "1.07",
-    "helddate": "2026/12/23",
-    "release": "2026/12/23"
-  },
-  {
-    "id": "mobo_my5uv1c3hqaifw",
-    "model": "B760M Pro RS/D4 Gen5",
-    "maker": "Intel",
-    "socket": "1700",
-    "link": "https://asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5",
-    "biospage": "https://www.asrock.com/mb/intel/B760M%20Pro%20RSD4%20Gen5/bios.html",
-    "heldversion": "1.07",
-    "helddate": "2026/12/23",
-    "release": "2026/12/23"
   }
 ]
