@@ -3003,6 +3003,17 @@
     "release": "2025/3/3"
   },
   {
+    "id": "mobo_mata7n8pzbmdwx",
+    "model": "B850M-A",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B850M-A",
+    "biospage": "https://www.asrock.com/mb/amd/B850M-A/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/29",
+    "release": "2025/4/24"
+  },
+  {
     "id": "mobo_m8sa6f81674xyp",
     "model": "B850M-X R2.0",
     "maker": "AMD",
@@ -3119,8 +3130,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/B650%20PG%20Lightning%20WiFi",
     "biospage": "https://pg.asrock.com/mb/amd/B650%20PG%20Lightning%20WiFi/bios.html",
-    "heldversion": "4.43",
-    "helddate": "2026/7/17",
+    "heldversion": "4.70",
+    "helddate": "2026/12/30",
     "release": null
   },
   {
@@ -3133,17 +3144,6 @@
     "heldversion": "4.70",
     "helddate": "2026/12/17",
     "release": "2025/5/15"
-  },
-  {
-    "id": "mobo_mata7n8pzbmdwx",
-    "model": "B850M-A",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B850M-A",
-    "biospage": "https://www.asrock.com/mb/amd/B850M-A/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/29",
-    "release": "2025/4/24"
   },
   {
     "id": "mobo_mdz6d4pqjk9mtx",
