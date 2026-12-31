@@ -776,8 +776,8 @@
     "socket": "1700",
     "link": "https://asrock.com/mb/intel/Z790%20Riptide%20WiFi",
     "biospage": "https://pg.asrock.com/mb/intel/Z790%20Riptide%20WiFi/bios.html",
-    "heldversion": "15.02",
-    "helddate": "2026/6/24",
+    "heldversion": "16.03",
+    "helddate": "2026/12/31",
     "release": null
   },
   {
@@ -3124,17 +3124,6 @@
     "release": "2025/2/26"
   },
   {
-    "id": "mobo_m8bhibtmk2h5mj",
-    "model": "B650 PG Lightning WiFi",
-    "maker": "AMD",
-    "socket": "AM5",
-    "link": "https://asrock.com/mb/amd/B650%20PG%20Lightning%20WiFi",
-    "biospage": "https://pg.asrock.com/mb/amd/B650%20PG%20Lightning%20WiFi/bios.html",
-    "heldversion": "4.70",
-    "helddate": "2026/12/30",
-    "release": null
-  },
-  {
     "id": "mobo_mata7gtv1nnceg",
     "model": "B850M Pro Plus WiFi",
     "maker": "AMD",
@@ -3309,6 +3298,17 @@
     "heldversion": "4.71",
     "helddate": "2026/12/14",
     "release": "2025/3/3"
+  },
+  {
+    "id": "mobo_m8bhibtmk2h5mj",
+    "model": "B650 PG Lightning WiFi",
+    "maker": "AMD",
+    "socket": "AM5",
+    "link": "https://asrock.com/mb/amd/B650%20PG%20Lightning%20WiFi",
+    "biospage": "https://pg.asrock.com/mb/amd/B650%20PG%20Lightning%20WiFi/bios.html",
+    "heldversion": "4.70",
+    "helddate": "2026/12/30",
+    "release": null
   },
   {
     "id": "mobo_m9p9vd2ntwi395",
@@ -3746,8 +3746,8 @@
     "socket": "AM5",
     "link": "https://asrock.com/mb/amd/X600TM-ITX",
     "biospage": "https://www.asrock.com/mb/amd/X600TM-ITX/bios.html",
-    "heldversion": "4.02",
-    "helddate": "2025/11/6",
+    "heldversion": "5.08",
+    "helddate": "2026/12/31",
     "release": null
   },
   {
